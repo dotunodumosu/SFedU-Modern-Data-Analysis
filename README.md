@@ -1,57 +1,150 @@
-# Modern Data Analysis - Southern Federal University (SFedU)
+# Modern Data Analysis | Southern Federal University (SFedU)
 
-A collection of practical assignments, Jupyter notebooks, and supporting materials completed for the **Modern Data Analysis** course at Southern Federal University (SFedU).
+An academic portfolio documenting practical work in Python programming, data analysis, numerical computing, data manipulation, and statistical visualization.
 
-The repository documents my practical work in Python programming, numerical computing, data manipulation, exploratory data analysis, and statistical visualization as part of my MSc studies.
+This repository contains selected coursework completed as part of my MSc studies at Southern Federal University (SFedU). Each assignment is organized with its relevant notebook, submission document, dataset, and supporting materials where available.
 
-## About the Project
+## Assignment Gallery
 
-This repository serves as an academic portfolio of my coursework and practical development in data analysis. It brings together assignment notebooks, submission documents, course references, and presentation notes where available.
+### 1. California Housing — Exploratory Data Analysis and Preprocessing
 
-The objectives are to:
+An exploratory analysis of the California Housing dataset, covering data inspection, missing-value analysis, descriptive statistics, correlation analysis, categorical variables, and preprocessing.
 
-- Apply Python libraries to practical data analysis problems.
-- Perform numerical calculations and data manipulation.
+**Selected visualizations**
+
+| Pearson Correlation Matrix | Correlation with Median House Value |
+|---|---|
+| ![Pearson Correlation Matrix](assets_figures/gallery/california_housing/Pearson_Correlation_Matrix.png) | ![Correlation with Median House Value](assets_figures/gallery/california_housing/Correlation_With_Median_House_Value.png) |
+
+| House Value by Ocean Proximity | Income Quartile Heatmap |
+|---|---|
+| ![House Value by Ocean Proximity](assets_figures/gallery/california_housing/House_Value_By_Ocean_Proximity.png) | ![Income Quartile Heatmap](assets_figures/gallery/california_housing/Income_Quartile_Heatmap.png) |
+
+**Assignment files**
+
+- [Jupyter Notebook](California_Housing_Data_Analysis/MDA_1st_Lab_Data_Analysis_Submission_Odumosu_Oluwasomidotun.ipynb)
+- [PDF Submission](California_Housing_Data_Analysis/MDA_1st_Lab_Data_Analysis_Submission_Odumosu_Oluwasomidotun.pdf)
+- [HTML Report](California_Housing_Data_Analysis/MDA_1st_Lab_Data_Analysis_Submission_Odumosu_Oluwasomidotun.html)
+- [Dataset](California_Housing_Data_Analysis/housing.csv)
+
+### 2. Matplotlib — Pyplot Visualization
+
+Practical work using Matplotlib to create and customize plots, including multiple data series, scatter plots, histograms, and annotated visualizations.
+
+**Selected visualizations**
+
+| Multiple Styled Series | Scatter Plot |
+|---|---|
+| ![Multiple Styled Series](assets_figures/gallery/matplotlib/Multiple_Styled_Series.png) | ![Scatter Plot](assets_figures/gallery/matplotlib/Scatter_Plot_With_Data_Columns.png) |
+
+| Histogram | Annotated Local Maximum |
+|---|---|
+| ![Histogram](assets_figures/gallery/matplotlib/Histogram_Of_Simulated_Values.png) | ![Annotated Local Maximum](assets_figures/gallery/matplotlib/Annotated_Local_Maximum.png) |
+
+**Assignment file**
+
+- [Matplotlib Jupyter Notebook](Matplotlib_Pyplot_Task_04/Odumosu_MDA_Task_1a_Matplotlib_Pyplot_.ipynb)
+
+### 3. Seaborn — Statistical Data Visualization
+
+Practical use of Seaborn for statistical visualization, including regression analysis, categorical comparisons, and correlation heatmaps.
+
+**Selected visualizations**
+
+| Bill and Tip Regression | Tip Percentage by Day |
+|---|---|
+| ![Bill and Tip Regression](assets_figures/gallery/seaborn/Bill_And_Tip_Regression.png) | ![Tip Percentage by Day](assets_figures/gallery/seaborn/Tip_Percentage_By_Day.png) |
+
+| Mean Tip Percentage by Meal | Correlation Matrix |
+|---|---|
+| ![Mean Tip Percentage by Meal](assets_figures/gallery/seaborn/Mean_Tip_Percentage_By_Meal.png) | ![Seaborn Correlation Matrix](assets_figures/gallery/seaborn/Correlation_Matrix.png) |
+
+**Assignment file**
+
+- [Seaborn Jupyter Notebook](Matplotlib_Pyplot_Task_04/Modern_Data_Analysis_Task_4_Seaborn_Odumosu.ipynb)
+
+### 4. Pandas Lab 3 — Data Manipulation and Analysis
+
+Practical exercises using pandas for working with structured data, data manipulation, and analysis.
+
+**Assignment files**
+
+- [Final Jupyter Notebook](Pandas_Lab_3_Task_03/Modern_Data_Analysis_Pandas_Lab3_Final_Submission_Odumosu.ipynb)
+- [Final PDF Submission](Pandas_Lab_3_Task_03/Modern_Data_Analysis_Pandas_Lab3_Final_Submission_Odumosu.pdf)
+- [Earlier Notebook](Pandas_Lab_3_Task_03/Modern_Data_Analysis_Pandas_Lab3_Odumosu.ipynb)
+
+### 5. Python Lab 0 — Python Fundamentals
+
+Practical exercises covering introductory Python programming concepts.
+
+**Assignment files**
+
+- [Jupyter Notebook](Python_Lab_0_Task_01/Odumosu_Oluwasomidotun_Python_Lab_0_Task1.ipynb)
+- [PDF Submission](Python_Lab_0_Task_01/MDA_Task1_Odumosu_Oluwasomidotun.pdf)
+- [Presentation Notes](Python_Lab_0_Task_01/Task%201%20presentation.txt)
+
+### 6. Python Lab 1 — Python Programming
+
+Practical exercises focused on Python programming and problem-solving.
+
+**Assignment files**
+
+- [PDF Submission](Python_Lab_1_Task_02/Modern_Data_Analysis_Task_2_Odumosu.pdf)
+- [Presentation Notes](Python_Lab_1_Task_02/Task%202%20presentation.txt)
+
+## Project Objectives
+
+- Apply Python to practical data analysis problems.
+- Use numerical and data manipulation libraries effectively.
 - Explore datasets using descriptive statistics and analytical methods.
-- Communicate analytical results through clear visualizations.
-- Develop organized, reproducible, and well-documented analytical workflows.
+- Communicate findings through clear and meaningful visualizations.
+- Build organized, reproducible, and well-documented analytical workflows.
 
 ## Technologies
 
-- **Python** - programming and analysis
-- **NumPy** - numerical computing
-- **pandas** - data manipulation and analysis
-- **Matplotlib** - data visualization
-- **Seaborn** - statistical visualization
-- **Jupyter Notebook** - interactive analysis and documentation
+| Technology | Application |
+|---|---|
+| Python | Programming and analysis |
+| NumPy | Numerical computing |
+| pandas | Data manipulation and analysis |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Jupyter Notebook | Interactive analysis and documentation |
 
 ## Repository Structure
 
-| Directory | Contents |
-|---|---|
-| `Python_Lab_0_Task_01/` | Python Lab 0 notebook, assignment PDF, and supporting materials |
-| `Python_Lab_1_Task_02/` | Python Lab 1 notebook, submission PDF, presentation notes, and references |
-| `Pandas_Lab_3_Task_03/` | Pandas Lab 3 notebooks, submission PDFs, and course references |
-| `Matplotlib_Pyplot_Task_04/` | Matplotlib and visualization notebooks and supporting PDFs |
-| `Pandas_Data_Visualization_Task_04/` | Reserved for future coursework |
-| `Seaborn_Pydata_Task_04/` | Reserved for future coursework |
-| `assets/` | Reserved for supporting project assets |
-| `assets_figures/` | Reserved for figures used in documentation |
-
-Additional coursework and supporting materials will be added as the course progresses.
+```text
+SFedU-Modern-Data-Analysis/
+├── California_Housing_Data_Analysis/
+│   ├── housing.csv
+│   ├── MDA_1st_Lab_Data_Analysis_Submission_Odumosu_Oluwasomidotun.ipynb
+│   ├── MDA_1st_Lab_Data_Analysis_Submission_Odumosu_Oluwasomidotun.html
+│   └── MDA_1st_Lab_Data_Analysis_Submission_Odumosu_Oluwasomidotun.pdf
+├── Python_Lab_0_Task_01/
+├── Python_Lab_1_Task_02/
+├── Pandas_Lab_3_Task_03/
+├── Matplotlib_Pyplot_Task_04/
+├── Pandas_Data_Visualization_Task_04/
+├── Seaborn_Pydata_Task_04/
+└── assets_figures/
+    └── gallery/
+        ├── california_housing/
+        ├── matplotlib/
+        └── seaborn/
+```
 
 ## Getting Started
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/dotunodomosu/SFedU-Modern-Data-Analysis.git
+git clone https://github.com/dotunodumosu/SFedU-Modern-Data-Analysis.git
 cd SFedU-Modern-Data-Analysis
 ```
 
 ### 2. Install dependencies
 
-Ensure Python and `pip` are installed, then run:
+Make sure Python and pip are installed, then run:
 
 ```bash
 pip install -r requirements.txt
@@ -59,7 +152,9 @@ pip install -r requirements.txt
 
 ### 3. Open a notebook
 
-Open the relevant `.ipynb` file using Jupyter Notebook, JupyterLab, or Google Colab. Run cells in order and check any required file paths before executing the analysis.
+Open the relevant `.ipynb` file using Jupyter Notebook, JupyterLab, or Google Colab.
+
+For the California Housing assignment, keep `housing.csv` in the same folder as the notebook so that the dataset can be located using the notebook's relative file path.
 
 ## Academic Context
 
@@ -67,10 +162,10 @@ Open the relevant `.ipynb` file using Jupyter Notebook, JupyterLab, or Google Co
 - **Programme:** MSc Computational Modeling in Technology and Finance
 - **Course:** Modern Data Analysis
 - **Author:** Oluwasomidotun Odumosu
-- **Official Student Email:** [odumosu@sfedu.ru](mailto:odumosu@sfedu.ru)
+- **University Email:** [odumosu@sfedu.ru](mailto:odumosu@sfedu.ru)
 
 ## Academic and Reproducibility Notes
 
-The notebooks and documents are organized to support learning, review, and reproducibility. Results should be interpreted in the context of each assignment, its data, assumptions, and methodology.
+This repository is maintained as an academic coursework portfolio and a record of ongoing technical development.
 
-This repository is maintained as an academic coursework portfolio and a record of my ongoing technical development.
+The notebooks and supporting documents are provided for learning, review, and reproducibility. Results should be interpreted in the context of each assignment, its dataset, assumptions, and methodology.
