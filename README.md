@@ -92,6 +92,55 @@ Practical exercises focused on Python programming and problem-solving.
 - [PDF Submission](Python_Lab_1_Task_02/Modern_Data_Analysis_Task_2_Odumosu.pdf)
 - [Presentation Notes](Python_Lab_1_Task_02/Task%202%20presentation.txt)
 
+### 7. Flight Price Prediction - Exploratory Data Analysis and Preprocessing
+
+A preliminary data analysis and preprocessing study using the Kaggle Flight Price Prediction dataset. The analysis examines flight characteristics, ticket-price distributions, numerical relationships and differences between Economy and Business travel classes.
+
+**Analysis and preprocessing tasks**
+
+- Inspected dataset structure, variables and data quality.
+- Checked missing values and duplicate flight records.
+- Created a categorical route feature from source and destination cities.
+- Applied descriptive statistics and visual analysis to numerical variables.
+- Examined categorical variables and group comparisons.
+- Investigated correlations and potential outliers using the IQR method.
+- Demonstrated missing-value treatment decisions and one-hot encoding.
+- Documented findings and preprocessing decisions.
+
+**Key findings**
+
+- The dataset contains 300,153 flight records and 12 original columns.
+- No missing values were detected in the selected dataset.
+- The `Unnamed: 0` index-like column was excluded from duplicate detection and working analysis.
+- Ticket-price distributions differ substantially between Economy and Business classes.
+- Potential outliers were retained because unusual fares are not automatically data errors.
+- The analysis is exploratory and does not establish causal relationships.
+
+**Assignment files**
+
+- [Jupyter Notebook](Flight_Price_Prediction_Task_05/MDA_DataPreprocessing_PDA_Variant9_Odumosu_Oluwasomidotun.ipynb)
+- [PDF Submission](Flight_Price_Prediction_Task_05/MDA_DataPreprocessing_PDA_Variant9_Odumosu_Oluwasomidotun.pdf)
+
+**Visualisation gallery**
+
+| Ticket Price Distribution | Price Distribution by Class |
+|---|---|
+| ![Flight Price Distribution](Flight_Price_Prediction_Task_05/visualizations/flight_price_distribution.png) | ![Price Distribution by Class](Flight_Price_Prediction_Task_05/visualizations/price_distribution_by_class.png) |
+
+| Average Price by Airline and Class | Average Price by Number of Stops |
+|---|---|
+| ![Airline Price by Class](Flight_Price_Prediction_Task_05/visualizations/airline_price_by_class.png) | ![Average Price by Stops](Flight_Price_Prediction_Task_05/visualizations/average_price_by_stops.png) |
+
+| Flight Duration vs Ticket Price | Numerical Correlation Heatmap |
+|---|---|
+| ![Duration vs Price](Flight_Price_Prediction_Task_05/visualizations/duration_vs_price_scatterplot.png) | ![Flight Price Correlation Heatmap](Flight_Price_Prediction_Task_05/visualizations/flight_price_correlation_heatmap.png) |
+
+**Dataset source**
+
+The original dataset is available from [Kaggle - Flight Price Prediction](https://www.kaggle.com/datasets/shubhambathwal/flight-price-prediction). Download the CSV separately and place it beside the notebook before executing it.
+
+---
+
 ## Project Objectives
 
 - Apply Python to practical data analysis problems.
