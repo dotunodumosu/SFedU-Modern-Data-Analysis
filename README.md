@@ -141,6 +141,54 @@ The original dataset is available from [Kaggle - Flight Price Prediction](https:
 
 ---
 
+### 8. KNN and Linear Models Lab 2 — Classification and Regression
+
+This assignment investigates supervised machine learning using K-Nearest Neighbours (KNN), Perceptron, and Stochastic Gradient Descent (SGD). It combines theoretical explanations, practical implementation, cross-validation, model evaluation, and visual analysis.
+
+**Key analytical tasks**
+
+- Explained KNN classification, regression, distance metrics, and majority voting.
+- Investigated the influence of feature scaling on KNN classification.
+- Compared Euclidean and Manhattan distance metrics for regression.
+- Applied cross-validation and hyperparameter selection.
+- Implemented and evaluated Perceptron and SGD classification models.
+- Examined convergence behaviour and two-dimensional decision boundaries.
+- Discussed model performance, limitations, and appropriate evaluation practices.
+
+**Selected experimental results**
+
+| Experiment | Result |
+|---|---|
+| Wine KNN — raw features | Best mean CV accuracy: 0.741429 |
+| Wine KNN — standardized features | Best mean CV accuracy: 0.977460 |
+| Improvement after standardization | 23.60 percentage points |
+| California Housing — Euclidean KNN | RMSE: 0.528550; R²: 0.790017 |
+| California Housing — Manhattan KNN | RMSE: 0.534048; R²: 0.785657 |
+| Iris — best sklearn model CV accuracy | 0.985714 |
+| Iris — modified custom Perceptron test accuracy | 1.000000 |
+
+The California Housing RMSE values are expressed in the dataset's target units (hundreds of thousands of US dollars). Cross-validation and test-set results represent different evaluation procedures and should not be interpreted as interchangeable.
+
+**Visualisation gallery**
+
+| Wine KNN — Effect of Feature Scaling | California Housing — KNN Cross-Validation |
+|---|---|
+| ![Wine KNN cross-validation comparison](KNN_Linear_Models_Lab_2/figures/wine_knn_cross_validation.png) | ![Housing KNN cross-validation](KNN_Linear_Models_Lab_2/figures/housing_knn_cross_validation.png) |
+
+| Perceptron — Decision Boundaries | Custom Perceptron — Convergence |
+|---|---|
+| ![Perceptron two-dimensional decision boundaries](KNN_Linear_Models_Lab_2/figures/perceptron_2d_decision_boundaries.png) | ![Custom Perceptron convergence](KNN_Linear_Models_Lab_2/figures/custom_perceptron_convergence.png) |
+
+**Assignment files**
+
+- [Executed Jupyter Notebook](KNN_Linear_Models_Lab_2/MDA_2nd_Lab_on_DA_k-neigbors_Linear_Odumosu_Oluwasomidotun.ipynb)
+- [PDF Submission](KNN_Linear_Models_Lab_2/MDA_2nd_Lab_on_DA_k-neigbors_Linear_Odumosu_Oluwasomidotun.pdf)
+- [HTML Report](KNN_Linear_Models_Lab_2/MDA_2nd_Lab_on_DA_k-neigbors_Linear_Odumosu_Oluwasomidotun.html)
+
+
+
+---
+
 ## Project Objectives
 
 - Apply Python to practical data analysis problems.
@@ -158,12 +206,18 @@ The original dataset is available from [Kaggle - Flight Price Prediction](https:
 | pandas | Data manipulation and analysis |
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
+| scikit-learn | Machine learning algorithms, model selection, and evaluation |
 | Jupyter Notebook | Interactive analysis and documentation |
 
 ## Repository Structure
 
 ```text
 SFedU-Modern-Data-Analysis/
+    KNN_Linear_Models_Lab_2/
+        figures/
+        MDA_2nd_Lab_on_DA_k-neigbors_Linear_Odumosu_Oluwasomidotun.ipynb
+        MDA_2nd_Lab_on_DA_k-neigbors_Linear_Odumosu_Oluwasomidotun.pdf
+        MDA_2nd_Lab_on_DA_k-neigbors_Linear_Odumosu_Oluwasomidotun.html
 ├── California_Housing_Data_Analysis/
 │   ├── housing.csv
 │   ├── MDA_1st_Lab_Data_Analysis_Submission_Odumosu_Oluwasomidotun.ipynb
